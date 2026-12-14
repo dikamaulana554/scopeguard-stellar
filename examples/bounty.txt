@@ -1,0 +1,15 @@
+Example Bug Bounty — Stellar Soroban Program (testnet)
+
+In scope:
+- Soroban smart contracts deployed by the team on Stellar testnet,
+  including the native asset contract
+  CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC
+- All Soroban contracts in the team GitHub organization
+
+Out of scope:
+- Third-party contracts and bridges
+- Social engineering, DDoS
+- Mainnet testing is prohibited — testnet only
+
+Rewards: Critical $5,000 / High $2,500 / Medium $500 / Low $125.
+Report with a reproducible testnet PoC (tx hash or contract ID).

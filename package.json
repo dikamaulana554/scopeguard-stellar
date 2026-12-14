@@ -1,0 +1,24 @@
+{
+  "name": "scopeguard-stellar",
+  "version": "0.1.0",
+  "description": "ScopeGuard for Stellar — bounty scope verdicts for Soroban contracts and Stellar accounts",
+  "main": "index.js",
+  "directories": {
+    "example": "examples",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.js --bounty-file examples/bounty.txt --contract CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "scopeguard": "src/cli.js"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}

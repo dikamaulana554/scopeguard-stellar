@@ -1,0 +1,6 @@
+# soroban-sdk 29 requires rustc >= 1.91; this is the version the
+# testnet deployment in contracts/DEPLOYMENT.md was built with.
+[toolchain]
+channel = "1.100.1"
+profile = "minimal"
+targets = ["wasm32v1-none"]
